@@ -1,0 +1,174 @@
+﻿<Window x:Class="polafigur.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:polafigur"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <Rectangle Grid.Row="1" Grid.ColumnSpan="1"
+                   Grid.Column="0" Grid.RowSpan="3"
+                   Fill="DarkOrange"
+                   Width="100"
+                   Height="100"
+                   Margin="5"
+                   />
+        <Label VerticalContentAlignment="Center"
+               HorizontalContentAlignment="Center"
+               Grid.Row="0"
+               Grid.Column="0"
+               Grid.ColumnSpan="5"
+               Grid.RowSpan="1"
+               Content="Kwadrat"
+               FontSize="24"
+               Background="LightGray"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="1"
+               Grid.Column="1"
+               Content="Bok kwadratu:"
+               Margin="5"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="2"
+               Grid.Column="1"
+               Content="Pole kwadratu:"
+               Margin="5"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="3"
+               Grid.Column="1"
+               Content="Obwód kwadratu:"
+               Margin="5"
+               />
+        <TextBox Grid.Row="1"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <TextBox Grid.Row="2"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <TextBox Grid.Row="3"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <Button Grid.Row="1"
+                Grid.Column="3"
+                Grid.RowSpan="3"
+                Content="Oblicz Pole"
+                Margin="5"
+                Width="100"
+                Height="100"
+                />
+        <Button Grid.Row="1"
+                Grid.Column="4"
+                Grid.RowSpan="3"
+                Content="Oblicz Obwód"
+                Margin="5"
+                Width="100"
+                Height="100"
+                />
+        <Rectangle Grid.Row="5" Grid.ColumnSpan="1"
+                   Grid.Column="0" Grid.RowSpan="4"
+                   Fill="DarkOliveGreen"
+                   Width="200"
+                   Height="100"
+                   Margin="5"
+                   />
+        <Label VerticalContentAlignment="Center"
+               HorizontalContentAlignment="Center"
+               Grid.Row="4"
+               Grid.Column="0"
+               Grid.ColumnSpan="5"
+               Grid.RowSpan="1"
+               Content="Prostokąt"
+               FontSize="24"
+               Background="LightGray"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="5"
+               Grid.Column="1"
+               Content="Bok prostokąta:"
+               Margin="5"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="6"
+               Grid.Column="1"
+               Content="Bok prostokąta:"
+               Margin="5"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="7"
+               Grid.Column="1"
+               Content="Pole prostokąta:"
+               Margin="5"
+               />
+        <Label VerticalContentAlignment="Center"
+               Grid.Row="8"
+               Grid.Column="1"
+               Content="Obwód prostokąta:"
+               Margin="5"
+               />
+        <TextBox Grid.Row="5"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <TextBox Grid.Row="6"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <TextBox Grid.Row="7"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <TextBox Grid.Row="8"
+                 Grid.Column="2"
+                 Width="150"
+                 Margin="5"
+                 />
+        <Button Grid.Row="5"
+                Grid.Column="3"
+                Grid.RowSpan="3"
+                Content="Oblicz Pole"
+                Width="100"
+                Height="100"
+                Margin="5"
+                />
+        <Button Grid.Row="5"
+                Grid.Column="4"
+                Grid.RowSpan="3"
+                Content="Oblicz Obwód"
+                Width="100"
+                Height="100"
+                Margin="5"
+                />
+    </Grid>
+</Window>
